@@ -1,0 +1,50 @@
+body {
+    font-family: sans-serif;
+    background-color: black;
+}
+header {
+    background: rgb(109, 46, 151);
+    height: 100px;
+    color: white;
+}
+h1 {
+    text-align: center;
+    line-height: 100px;
+}
+button{
+    color:blue
+}
+article {
+    padding: 10px;
+    margin: 10px;
+    background:rgb(109, 46, 151);
+    flex: 1;
+}
+section {
+    display: flex;
+}
+ul {
+    color: white;
+    list-style: none;
+    padding-left: 0;
+}
+li {
+    padding: 10px 0;
+}
+.sidebar {
+    padding: 10px;
+    margin: 10px 10px 10px 0;
+    background: rgb(109, 46, 151);
+}
+.aside {
+    padding: 10px;
+    margin: 10px 10px 10px 0;
+    background: rgb(109, 46, 151);
+}
+Footer {
+    background: rgb(109, 46, 151);
+  text-align: center;
+    color: white;
+    height: 500px;
+  
+}
